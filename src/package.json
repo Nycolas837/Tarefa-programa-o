@@ -1,0 +1,17 @@
+{
+  "name": "calculadora-mathjs",
+  "version": "1.0.0",
+  "description": "Calculadora matemática utilizando TypeScript e Math.js",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "mathjs": "^14.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
